@@ -1,6 +1,6 @@
 # Optimal Curvature Pairs for BFGS
 
-This repository provides the code and the results of the numerical experiments in the paper *Optimal Curvature Pairs for BFGS: Global Superlinear and Doubly Exponential Convergence* by Junichi Kumada, Naoki Marumo, and Akiko Takeda.
+This repository provides the code and the results of the numerical experiments in the paper [*Optimal Curvature Pairs for BFGS: Global Superlinear and Doubly Exponential Convergence*](https://arxiv.org/abs/2612.45875) by Junichi Kumada, Naoki Marumo, and Akiko Takeda.
 
 ## Setup
 
